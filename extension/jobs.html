@@ -1,0 +1,77 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jhontu-pilot · Jobs</title>
+<style>
+  :root {
+    --bg: #f6f8fa; --card: #fff; --text: #1f2328; --muted: #57606a; --line: #d0d7de;
+    --green: #1f883d; --green-bg: #dafbe1; --blue: #0969da; --blue-bg: #ddf4ff;
+    --amber: #9a6700; --amber-bg: #fff8c5; --grey-bg: #eaeef2; --red: #cf222e; --red-bg: #ffebe9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117; --card: #161b22; --text: #e6edf3; --muted: #8d96a0; --line: #30363d;
+      --green: #3fb950; --green-bg: #12261e; --blue: #4493f8; --blue-bg: #121d2f;
+      --amber: #d29922; --amber-bg: #272115; --grey-bg: #21262d; --red: #f85149; --red-bg: #25171c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; background: var(--card); border-bottom: 1px solid var(--line); }
+  .bar { max-width: 1200px; margin: 0 auto; padding: 14px 16px 10px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  h1 { font-size: 18px; margin: 0 12px 0 0; }
+  .tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+  .tab { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 4px 12px; cursor: pointer; font-size: 13px; }
+  .tab[aria-pressed="true"] { background: var(--text); color: var(--card); border-color: var(--text); }
+  .tab .n { opacity: .7; margin-left: 4px; }
+  .grow { flex: 1; }
+  input[type=search], select { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 6px; padding: 6px 10px; font: inherit; }
+  input[type=search] { width: 240px; max-width: 100%; }
+  .btn { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 6px; padding: 5px 10px; cursor: pointer; font: inherit; font-size: 13px; white-space: nowrap; }
+  .btn:hover { background: var(--grey-bg); }
+  .btn.primary { background: var(--green); border-color: var(--green); color: #fff; }
+  .btn.small { padding: 3px 8px; font-size: 12px; }
+  main { max-width: 1200px; margin: 0 auto; padding: 12px 16px 40px; }
+  .hint { color: var(--muted); font-size: 13px; margin: 4px 0 12px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; color: var(--muted); font-weight: 600; background: var(--bg); }
+  tr:last-child td { border-bottom: 0; }
+  td.title a { color: var(--text); font-weight: 600; text-decoration: none; }
+  td.title a:hover { color: var(--blue); text-decoration: underline; }
+  .sub { color: var(--muted); font-size: 12px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 1px 8px; font-size: 12px; white-space: nowrap; }
+  .s-new { background: var(--blue-bg); color: var(--blue); }
+  .s-opened { background: var(--amber-bg); color: var(--amber); }
+  .s-applied { background: var(--green-bg); color: var(--green); }
+  .s-skipped, .s-filtered { background: var(--grey-bg); color: var(--muted); }
+  .actions { display: flex; gap: 6px; flex-wrap: wrap; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 10px; background: var(--card); border: 1px dashed var(--line); border-radius: 8px; }
+  @media (max-width: 760px) {
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { border-bottom: 1px solid var(--line); padding: 6px 0; }
+    td { border: 0; padding: 4px 10px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>Jobs found</h1>
+    <div class="tabs" id="tabs"></div>
+    <div class="grow"></div>
+    <input type="search" id="q" placeholder="Filter by title, company, city…">
+    <select id="site"><option value="">All sites</option></select>
+    <button class="btn" id="unmatched" title="Questions the tool had no answer for — add them to mappings.yaml / profile.yaml">Unanswered questions ↓</button>
+  </div>
+</header>
+<main>
+  <p id="status" role="status"></p><p class="hint" id="hint"></p>
+  <div id="list"></div>
+</main>
+<script src="platforms.js"></script><script src="search-status.js"></script><script src="jobs.js"></script>
+</body>
+</html>

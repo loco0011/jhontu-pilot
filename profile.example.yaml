@@ -1,0 +1,107 @@
+# Copy this file to profile.yaml and fill in your own details (profile.yaml is git-ignored).
+# Any value that is empty or contains "TODO" is treated as unknown:
+# the field is left empty and outlined red for you to fill by hand.
+# Yes/No values answer yes/no radios, selects and checkboxes.
+# Dates: dd/mm/yyyy or yyyy-mm-dd (converted automatically for date inputs); mm/yyyy for months.
+
+personal:
+  full_name: Jane Doe
+  first_name: Jane
+  last_name: Doe
+  dob: 01/01/2000
+  gender: TODO
+  email: jane.doe@example.com
+  phone: "+91 9000000000"
+  phone_local: "9000000000"
+  country_code: "+91"
+  city: Kolkata
+  state: West Bengal
+  country: India
+  pincode: TODO
+  nationality: Indian
+
+links:
+  linkedin: https://www.linkedin.com/in/your-profile
+  github: https://github.com/your-username
+  portfolio: https://example.com
+  website: https://example.com
+  intro_video: TODO
+
+resume:
+  default: ./Resume_FullStack.pdf
+  backend: ./Resume_Backend.pdf   # use when job title contains backend/laravel/php/node
+
+job:
+  current_title: Software Developer
+  current_company: Example Corp
+  currently_employed: Yes
+  total_experience_years: 3
+  total_experience_months: 0
+  relevant_experience_years: 3
+  notice_period: 30 days
+  notice_period_days: 30
+  last_working_day: TODO
+  available_from: TODO
+  current_ctc: 600000
+  current_ctc_lpa: 6
+  expected_ctc:
+    kolkata_or_remote: 720000      # used for Kolkata or remote jobs
+    other_state: 800000            # used for jobs in other cities
+  preferred_locations: Kolkata, Remote, Bengaluru, Hyderabad, Pune
+  work_mode: Onsite, Hybrid, Remote
+  willing_to_relocate: Yes
+  night_shift: No
+  six_day_week: No
+  travel: Occasional
+  open_to_startups: Yes
+  handled_team: No
+  work_authorization_india: Yes
+  needs_visa_sponsorship_abroad: Yes
+  employment_type: Full-time, Permanent
+
+education:
+  degree: B.Tech
+  branch: Computer Science and Engineering
+  college: Example Institute of Technology
+  university_city: Kolkata
+  start: 08/2018
+  end: 06/2022
+  graduation_year: 2022
+  cgpa: 8.0
+  cgpa_scale: 10
+  class_12: { board: TODO, percentage: TODO }
+  class_10: { board: TODO, percentage: TODO }
+
+experience:
+  - { company: Example Corp, title: Software Developer, location: Kolkata, start: 07/2022, end: present }
+
+skills:
+  primary: PHP, Laravel, Node.js, React.js, MySQL
+  full_list: PHP, Laravel, Node.js, Express, React.js, TypeScript, JavaScript, MySQL, PostgreSQL, Docker, Git
+  years:   # for "how many years of experience with X" fields
+    PHP: 3
+    Laravel: 3
+    JavaScript: 3
+    Node.js: 2
+    React: 2
+  worked_with_us_eu_clients: No
+  uses_ai_tools_daily: Yes
+  codeigniter: No
+
+canned_answers:
+  why_leaving: TODO
+  employment_gap: TODO
+  about_me: >
+    Full-stack developer with 3 years building production apps in Laravel, Node.js and React.
+  why_this_company: TODO-per-job   # leave unfilled, highlight red, write it per job
+  how_did_you_hear: LinkedIn
+  cover_letter: TODO-per-job
+
+# Alternative wordings tried for dropdowns/radios when the main value has no matching option
+# (keyed by the same dotted path as mappings.yaml).
+option_aliases:
+  education.degree: ["Bachelor of Technology", "Bachelor's Degree", "Bachelors", "B.E.", "Bachelor of Engineering"]
+  education.branch: ["Computer Science", "Computer Science and Engineering", "Computer Engineering", "Information Technology"]
+  canned_answers.how_did_you_hear: ["LinkedIn", "Job Board"]
+  job.employment_type: ["Full-time", "Full time", "Permanent"]
+  job.work_mode: ["Hybrid", "Onsite", "Remote"]

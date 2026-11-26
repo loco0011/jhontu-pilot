@@ -1,0 +1,622 @@
+# profile key (dotted path into profile.yaml)  ->  keywords found in a field's
+# label / aria-label / placeholder / name / id.
+# Matching is case-insensitive on whole words (punctuation, _ and camelCase are split).
+# The LONGEST matching keyword wins; if two different keys tie, the field is skipped.
+# "How many years of experience with <skill>" is answered from skills.years (see match.js).
+# Add descriptors from unmatched.json here as you meet new forms.
+
+# ---------------- personal ----------------
+personal.full_name:
+  - name
+  - full name
+  - fullname
+  - your name
+  - legal name
+  - candidate name
+  - applicant name
+
+personal.first_name:
+  - first name
+  - firstname
+  - fname
+  - given name
+  - forename
+  - preferred first name
+  - preferred name
+
+personal.last_name:
+  - last name
+  - lastname
+  - lname
+  - surname
+  - family name
+
+personal.dob:
+  - dob
+  - date of birth
+  - birth date
+  - birthdate
+  - birthday
+
+personal.gender:
+  - gender
+  - gender identity
+  - sex
+
+personal.email:
+  - email
+  - e mail
+  - email address
+  - email id
+  - confirm email
+
+personal.phone:
+  - phone
+  - phone number
+  - mobile
+  - mobile number
+  - mobile phone number
+  - cell
+  - contact number
+  - telephone
+  - whatsapp number
+
+personal.phone_local:
+  - phone number without country code
+  - 10 digit mobile number
+  - mobile number without country code
+
+personal.country_code:
+  - country code
+  - dial code
+  - phone country code
+  - isd code
+
+personal.city:
+  - city
+  - town
+  - current city
+
+personal.state:
+  - state
+  - province
+  - state province
+  - region
+
+personal.country:
+  - country
+  - country of residence
+  - phone country
+
+personal.location:            # computed by the tool: "city, state, country"
+  - location
+  - current location
+  - where are you located
+  - address
+  - location city
+  - residential address
+
+personal.pincode:
+  - pincode
+  - pin code
+  - postal code
+  - zip
+  - zip code
+  - postcode
+
+personal.nationality:
+  - nationality
+  - citizenship
+
+# ---------------- links ----------------
+links.linkedin:
+  - linkedin
+  - linkedin profile
+  - linkedin url
+  - urls linkedin
+  - linked in
+
+links.github:
+  - github
+  - github url
+  - github profile
+  - urls github
+
+links.portfolio:
+  - portfolio
+  - portfolio url
+  - portfolio link
+  - urls portfolio
+  - work samples
+
+links.website:
+  - website
+  - personal website
+  - personal site
+  - other website
+  - blog
+  - urls other
+
+links.intro_video:
+  - intro video
+  - introduction video
+  - video introduction
+  - video resume
+  - self introduction video
+  - loom
+  - video link
+
+# ---------------- job ----------------
+job.current_title:
+  - current title
+  - job title
+  - current role
+  - current designation
+  - designation
+  - current position
+  - title
+  - most recent title
+
+job.current_company:
+  - current company
+  - current employer
+  - company name
+  - present company
+  - org
+  - organization
+  - current organization
+  - employer
+  - most recent employer
+  - last company
+
+job.currently_employed:
+  - currently employed
+  - currently working
+  - are you working
+  - employment status
+  - current employment status
+
+job.total_experience_years:
+  - years of experience
+  - total experience
+  - experience in years
+  - total years of experience
+  - years experience
+  - how many years
+  - work experience years
+  - total work experience
+  - overall experience
+  - experience years
+
+job.total_experience_months:
+  - experience months
+  - months of experience
+  - total experience months
+  - months
+
+job.relevant_experience_years:
+  - relevant experience
+  - relevant years of experience
+  - years of relevant experience
+  - relevant work experience
+
+job.notice_period:
+  - notice
+  - notice period
+  - serving notice
+
+job.notice_period_days:
+  - notice period days
+  - notice period in days
+  - notice days
+
+job.last_working_day:
+  - last working day
+  - last working date
+  - lwd
+  - last day at
+
+job.available_from:
+  - available from
+  - availability
+  - joining
+  - joining date
+  - available to start
+  - earliest start date
+  - start date
+  - when can you start
+  - when can you join
+  - availability to join
+  - how soon can you join
+  - date available
+
+job.current_ctc:
+  - ctc
+  - current ctc
+  - cctc
+  - current salary
+  - current compensation
+  - current annual salary
+  - current package
+  - present salary
+  - current annual ctc
+  - current fixed ctc
+
+job.current_ctc_lpa:
+  - current ctc lpa
+  - current ctc in lpa
+  - current salary lpa
+  - current salary in lpa
+  - current ctc in lakhs
+  - cctc lpa
+
+job.expected_ctc:              # REPL: f = kolkata_or_remote, fo = other_state
+  - expected ctc
+  - ectc
+  - expected salary
+  - expected compensation
+  - salary expectation
+  - salary expectations
+  - desired salary
+  - desired compensation
+  - expected package
+  - compensation expectations
+  - expected annual ctc
+  - expected ctc lpa
+  - expected ctc in lpa
+
+job.preferred_locations:
+  - preferred location
+  - preferred locations
+  - preferred work location
+  - preferred job location
+  - location preference
+
+job.work_mode:
+  - work mode
+  - work model
+  - preferred work mode
+  - work arrangement
+  - workplace preference
+  - workplace type
+  - remote hybrid or onsite
+
+job.willing_to_relocate:
+  - relocate
+  - relocation
+  - willing to relocate
+  - open to relocation
+  - open to relocating
+  - comfortable relocating
+
+job.night_shift:
+  - night shift
+  - night shifts
+  - rotational shift
+  - rotational shifts
+  - us shift
+  - uk shift
+  - shift timings
+  - work in shifts
+
+job.six_day_week:
+  - 6 days
+  - six days
+  - 6 day
+  - six day
+  - 6 days a week
+  - 6 days working
+  - saturday
+
+job.travel:
+  - travel
+  - willing to travel
+  - travel requirement
+  - comfortable travelling
+  - comfortable traveling
+
+job.open_to_startups:
+  - startup environment
+  - work in a startup
+  - early stage
+  - early stage startup
+  - fast paced startup
+  - comfortable working in a startup
+
+job.handled_team:
+  - handled a team
+  - managed a team
+  - team handling
+  - lead a team
+  - led a team
+  - team lead experience
+  - people management
+  - mentored
+
+job.work_authorization_india:
+  - work authorization
+  - work authorisation
+  - authorized to work
+  - authorised to work
+  - legally authorized
+  - legally authorised
+  - legally eligible
+  - eligible to work
+  - right to work
+  - authorized to work in india
+  - eligible to work in india
+
+job.needs_visa_sponsorship_abroad:
+  - sponsorship
+  - visa sponsorship
+  - require sponsorship
+  - need sponsorship
+  - require visa
+
+job.employment_type:
+  - employment type
+  - job type
+  - type of employment
+  - preferred employment type
+
+# ---------------- education ----------------
+education.degree:
+  - degree
+  - highest qualification
+  - qualification
+  - education level
+  - highest degree
+  - highest education
+
+education.branch:
+  - discipline
+  - field of study
+  - major
+  - specialization
+  - specialisation
+  - branch
+  - stream
+  - course
+
+education.college:
+  - college
+  - university
+  - school
+  - institution
+  - school name
+  - college name
+  - university name
+  - institute
+
+education.university_city:
+  - university city
+  - college city
+  - college location
+  - university location
+  - school location
+
+education.start:
+  - education start
+  - education start date
+  - course start
+  - college start date
+  - start year of degree
+
+education.end:
+  - education end
+  - education end date
+  - course end
+  - college end date
+  - graduation date
+  - end year of degree
+
+education.graduation_year:
+  - graduation year
+  - year of graduation
+  - passing year
+  - year of passing
+  - grad year
+  - passout year
+  - pass out year
+
+education.cgpa:
+  - cgpa
+  - gpa
+  - cpi
+  - grade
+  - graduation percentage
+  - degree percentage
+  - b tech percentage
+  - aggregate
+
+education.cgpa_scale:
+  - cgpa scale
+  - gpa scale
+  - cgpa out of
+  - gpa out of
+  - grading scale
+
+education.class_12.percentage:
+  - 12th percentage
+  - 12th marks
+  - class 12 percentage
+  - class xii percentage
+  - hsc percentage
+  - higher secondary percentage
+  - 12th grade percentage
+  - intermediate percentage
+
+education.class_12.board:
+  - 12th board
+  - class 12 board
+  - class xii board
+  - hsc board
+  - higher secondary board
+
+education.class_10.percentage:
+  - 10th percentage
+  - 10th marks
+  - class 10 percentage
+  - class x percentage
+  - ssc percentage
+  - secondary percentage
+  - matriculation percentage
+
+education.class_10.board:
+  - 10th board
+  - class 10 board
+  - class x board
+  - ssc board
+  - secondary board
+
+# ---------------- previous job (experience list: 0 = most recent, 1 = the one before) ----------------
+experience.1.company:
+  - previous company
+  - previous employer
+  - previous organization
+  - past employer
+
+experience.1.title:
+  - previous title
+  - previous designation
+  - previous role
+  - previous job title
+
+# ---------------- skills ----------------
+skills.primary:
+  - skills
+  - key skills
+  - primary skills
+  - tech stack
+  - core skills
+  - top skills
+
+skills.full_list:
+  - technical skills
+  - all skills
+  - list your skills
+  - technologies
+  - tools and technologies
+  - technologies you have worked with
+
+skills.worked_with_us_eu_clients:
+  - us clients
+  - eu clients
+  - uk clients
+  - international clients
+  - foreign clients
+  - overseas clients
+  - global clients
+  - us eu clients
+
+skills.uses_ai_tools_daily:
+  - ai tools
+  - ai coding
+  - ai assisted
+  - do you use ai
+  - use ai tools
+  - ai tools daily
+  - copilot
+  - chatgpt
+  - claude code
+  - genai tools
+
+skills.codeigniter:
+  - codeigniter
+  - code igniter
+
+# ---------------- canned answers ----------------
+canned_answers.why_leaving:
+  - why leaving
+  - reason for leaving
+  - why are you leaving
+  - why did you leave
+  - reason for change
+  - why do you want to leave
+  - reason for job change
+  - reason for looking
+
+canned_answers.employment_gap:
+  - employment gap
+  - gap in employment
+  - career gap
+  - explain gap
+  - gap in your resume
+  - explain any gaps
+
+canned_answers.about_me:
+  - about yourself
+  - tell us about yourself
+  - tell us about you
+  - about me
+  - introduce yourself
+  - summary
+  - profile summary
+  - additional information
+
+canned_answers.why_this_company:
+  - why this company
+  - why do you want to work
+  - why are you interested
+  - why do you want to join
+  - why us
+  - what interests you
+  - why are you applying
+
+canned_answers.how_did_you_hear:
+  - how did you hear
+  - how did you find
+  - hear about us
+  - hear about this
+  - source
+  - referral source
+  - where did you hear
+  - how you heard
+  - heard about
+  - how did you learn
+  - how did you come across
+
+canned_answers.cover_letter:
+  - cover letter
+  - coverletter
+
+# Phrases that WIN over the keys above (longest match) but must be left for you to
+# answer, e.g. your India work authorisation must not answer a US/UK question.
+_skip:
+  - authorized to work in the united states
+  - authorised to work in the united states
+  - legally authorized to work in the united states
+  - authorized to work in the us
+  - authorized to work in the uk
+  - authorised to work in the uk
+  - authorized to work in canada
+  - right to work in the uk
+  - eligible to work in the united states
+  - authorized to work in the country
+  - authorised to work in the country
+  - legally authorized to work in the country
+  - country for which you are applying
+  - ai notetakers
+  - ai notetaker
+  - record the interview
+  - race
+  - ethnicity
+  - veteran
+  - disability
+
+# Descriptors containing any of these are never auto-filled (they'd otherwise
+# match generic keywords like "name" / "email" / "phone").
+_ignore:
+  - referrer
+  - referred by
+  - referral name
+  - referee
+  - reference
+  - emergency contact
+  - manager name
+  - recruiter
+  - hiring manager
+  - search
+  - captcha
+  - pronunciation
+  - pronounce

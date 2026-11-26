@@ -1,0 +1,8 @@
+node_modules/
+browser-profile/
+*.pdf
+unmatched.json
+jobs.json
+extension/config.js
+extension/resumes/
+profile.yaml

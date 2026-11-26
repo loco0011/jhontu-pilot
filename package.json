@@ -1,0 +1,15 @@
+{
+  "name": "jhontu-pilot",
+  "version": "1.0.0",
+  "description": "Local job-application form filler (Playwright, no LLM, zero API cost)",
+  "main": "filler.js",
+  "private": true,
+  "scripts": {
+    "start": "node filler.js",
+    "ext": "node build-extension.js"
+  },
+  "dependencies": {
+    "js-yaml": "^5.5.0",
+    "playwright": "^1.65.1"
+  }
+}

@@ -1,0 +1,34 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Jhontu-pilot</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="icons/icon32.png" width="27" height="27" alt="">Jhontu-pilot</div>
+    <div class="actions"><button id="results" type="button">Open job list</button><button id="fill" type="button">Fill this form</button></div>
+    <p id="feedback" role="status"></p>
+  </header>
+  <main>
+    <form id="filters">
+      <fieldset><legend>Job sites <small>Searched one at a time, in this order</small></legend><div class="choices" id="sites"></div></fieldset>
+      <fieldset><legend>Search locations <small>Select any</small></legend><div class="tiles" id="locations"></div></fieldset>
+      <fieldset><legend>Roles <small>Select any</small></legend><div class="roles" id="roles"></div></fieldset>
+      <fieldset><legend>Experience <small>Minimum years · 4 starts the 4–6 range</small></legend><div class="choices" id="years"></div></fieldset>
+      <fieldset><legend>Posted</legend><div class="choices" id="days"></div></fieldset>
+      <fieldset><legend>Work mode</legend><div class="choices" id="mode"></div></fieldset>
+    </form>
+  </main>
+  <footer>
+    <button class="primary" id="start" type="submit" form="filters">Find jobs</button>
+    <button id="stop" type="button" hidden>Stop search</button>
+    <progress id="progress" hidden></progress>
+    <p id="filterError" role="alert"></p>
+    <button id="updateExtension" type="button" hidden>Open Chrome extensions</button>
+    <p id="status" role="status"></p>
+  </footer>
+  <script src="search-filters.js"></script><script src="platforms.js"></script><script src="search-status.js"></script><script src="popup.js"></script>
+</body>
+</html>
